@@ -1,0 +1,38 @@
+/* Lumen Harvest — page chrome around the canvas. The game itself draws everything. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #070818;
+  overflow: hidden;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(120% 90% at 50% 0%, #141a3d 0%, #070818 60%, #04040d 100%);
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  background: #0a0c24;
+  border-radius: 6px;
+  box-shadow: 0 0 60px rgba(90, 120, 255, 0.25), 0 0 0 1px rgba(160, 180, 255, 0.12);
+  cursor: crosshair;
+}
+
+#fallback {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+  margin: 0;
+  text-align: center;
+  color: #8d94c9;
+  font: 14px/1.4 system-ui, sans-serif;
+}
